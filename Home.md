@@ -1,2 +1,3 @@
-Welcome to the - wiki!
-哈囉
+* Firmware Installation
+* Controller Assembly
+* Robotic Assembly
