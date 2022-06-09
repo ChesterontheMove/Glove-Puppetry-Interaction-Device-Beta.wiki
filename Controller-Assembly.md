@@ -16,7 +16,7 @@
 | ------------- | ------------- |
 | ![3_1](https://user-images.githubusercontent.com/103415409/172804385-e87e4f52-4d33-4c0f-93de-14c88ed2d8e4.jpg) | ![3_2](https://user-images.githubusercontent.com/103415409/172799201-707293d0-ffe3-451f-9d53-d9ef1ad22598.jpg) |
 
-### 4. 分別將微動開關插入指定位置
+### 4. 分別將按鍵開關插入指定位置
 
 | 動作 | 完成 |
 | ------------- | ------------- |
@@ -46,13 +46,13 @@
 | ------------- | ------------- |
 | ![8_1](https://user-images.githubusercontent.com/103415409/172801133-028c04b5-a057-41b5-906b-97777b58d279.jpg) | ![8_2](https://user-images.githubusercontent.com/103415409/172801143-264d275f-7ccf-49bb-8c34-8392c1f48e0d.jpg) |
 
-### 9. 連接按鈕電線
+### 9. 連接按鍵電線
 
 | 動作 | 完成 |
 | ------------- | ------------- |
 | ![9_1](https://user-images.githubusercontent.com/103415409/172801273-2ab0fb86-c70a-4606-b5a3-946ff794e7d0.jpg) | ![9_2](https://user-images.githubusercontent.com/103415409/172801283-33a9dc9c-ab3f-4f73-aa5b-1bde83411316.jpg) |
 
-### 10. 將按鈕電線往前方整理，上鍵從微動開關上方壓入
+### 10. 將按鍵電線往前方整理，上鍵從開關上方壓到底
 
 | 動作 | 完成 |
 | ------------- | ------------- |
