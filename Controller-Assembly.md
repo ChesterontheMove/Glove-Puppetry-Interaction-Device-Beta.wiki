@@ -14,7 +14,7 @@
 
 | 動作 | 完成 |
 | ------------- | ------------- |
-| ![3_2](https://user-images.githubusercontent.com/103415409/172799201-707293d0-ffe3-451f-9d53-d9ef1ad22598.jpg) | ![3_1](https://user-images.githubusercontent.com/103415409/172799208-1b81eaba-4700-4200-a50f-c5b58283ee2f.jpg) |
+| ![3_1](https://user-images.githubusercontent.com/103415409/172804385-e87e4f52-4d33-4c0f-93de-14c88ed2d8e4.jpg) | ![3_2](https://user-images.githubusercontent.com/103415409/172799201-707293d0-ffe3-451f-9d53-d9ef1ad22598.jpg) |
 
 ### 4. 分別將微動開關插入指定位置
 
