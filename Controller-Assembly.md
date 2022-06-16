@@ -50,7 +50,7 @@
 
 | 動作 | 完成 |
 | ------------- | ------------- |
-| ![9_1](https://user-images.githubusercontent.com/103415409/172801273-2ab0fb86-c70a-4606-b5a3-946ff794e7d0.jpg) | ![9_2](https://user-images.githubusercontent.com/103415409/172801283-33a9dc9c-ab3f-4f73-aa5b-1bde83411316.jpg) |
+| ![9_1](https://user-images.githubusercontent.com/103415409/173971006-d021d99f-79e2-432c-84a3-5c42934cb30e.jpg) | ![9_2](https://user-images.githubusercontent.com/103415409/172801283-33a9dc9c-ab3f-4f73-aa5b-1bde83411316.jpg) |
 
 ### 10. 將按鍵電線往前方整理，上鍵從開關上方壓到底
 
